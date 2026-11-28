@@ -1,9 +1,13 @@
 from languages import english
-
-
+from languages import igbo_10
+from languages import kamwe
+from languages import hausa
 
 loaded ={
     "english" : english.WORDS,
+    "igbo": igbo_10.WORDS,
+    "kamwe":kamwe.WORDS,
+    "hausa":hausa.WORDS,
     
 }
 while True:
