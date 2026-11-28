@@ -1,0 +1,25 @@
+NAME = "igbo"
+
+WORDS = {
+    "water": "MMIRI",
+    "food": "NRI",
+    "house": "ỤLỌ",
+    "person": "MMADỤ",
+    "child": "NWA",
+    "children": "ỤMỤAKA",
+    "money": "EGO",
+    "book": "AKWỤKWỌ",
+    "read": "GỤỌ",
+    "sun": "ANYANWỤ",
+    "moon": "ỌNWA",
+    "fire": "ỌKỤ",
+    "tree": "OSISI",
+    "dog": "NKỊTA",
+    "eye": "ANYA",
+    "head": "ISI",
+    "hand": "AKA",
+    "love": "ỊHỤNANYA",
+    "peace": "UDO",
+    "goat": "EWU",
+    "market": "AHỊA",
+}
