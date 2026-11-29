@@ -1,13 +1,15 @@
 from languages import english
 from languages import igbo_10
+from languages import yoruba
 from languages import kamwe
-from languages import hausa
+from languages import oyana
 
 loaded ={
     "english" : english.WORDS,
     "igbo": igbo_10.WORDS,
     "kamwe":kamwe.WORDS,
-    "hausa":hausa.WORDS,
+    "oyana":oyana.WORDS,
+    "yoruba":yoruba.WORDS,
     
 }
 while True:
