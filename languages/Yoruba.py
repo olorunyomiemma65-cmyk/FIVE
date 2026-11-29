@@ -1,0 +1,25 @@
+NAME = "yoruba"
+
+WORDS = {
+    "water": "Omi",
+    "food": "Ounjẹ",
+    "house": "Ile",
+    "person": "Eniyan",
+    "child": "Ọmọ",
+    "children": "Awọn ọmọ",
+    "money": "Owo",
+    "book": "Iwe",
+    "read": "Ka",
+    "sun": "Oorun",
+    "moon": "Oṣupa",
+    "fire": "Ina",
+    "tree": "Igi",
+    "dog": "Aja",
+    "eye": "Oju",
+    "head": "Ori",
+    "hand": "Ọwọ",
+    "love": "Ifẹ",
+    "peace": "Alaafia",
+    "goat": "Ewúrẹ",
+    "market": "Ọja",
+}
