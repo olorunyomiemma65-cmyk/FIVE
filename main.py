@@ -1,10 +1,6 @@
-from tkinter import Entry, Label ,Tk , Button, StringVar,OptionMenu
-from languages import english
-from languages import Igbo_10
-from languages import Yoruba
-from languages import kamwe
-from languages import oyana
 
+from tkinter import Entry, Label ,Tk , Button, StringVar,OptionMenu
+from languages import english, Igbo_10, kamwe, oyana,Yoruba
 loaded ={
     "english" : english.WORDS,
     "igbo": Igbo_10.WORDS,
@@ -27,24 +23,26 @@ def run_terminal():
     word = input ("Enter a word:").lower()
     print(loaded[lang].get(word,"Not added yet"))
     
-def run_gui():
-    window = Tk()
+def run_gui(): 
+    window= Tk
     window.title("language")
     window.geometry("500x250")
     
     
-selected = StringVar(value="english")
-result = StringVar()
+    selected = StringVar(value="english")
+    result = StringVar()
     
-def search_word():
+    def search_word():
      word = entry.get.strip().lower()
      result.set(loaded[selected.get()].get(word,"Not added yet"))
      
-OptionMenu(window, selected, *loaded.keys()).pack(pady=10)
-entry =Entry(window)
-entry.pack(pady=10)
-label(window,textvariable=result).pack(pady=10)
-window.mainloop()
+    OptionMenu(window, selected, *loaded.keys()).pack(pady=10)
+    entry = Entry(window)
+    entry.pack(pady=10)
+    Label(window, textvariable=result).pack(pady=10)
+    Button(window, text="Translate", command=search_word).pack(pady=10)
+    window.mainloop()
+
 
 choice = input("Type 1 for for terminal or 2 window: ")
 if choice == "1":
