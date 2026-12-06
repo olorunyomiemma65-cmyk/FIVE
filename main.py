@@ -1,11 +1,11 @@
 
 from tkinter import Entry, Label ,Tk , Button, StringVar,OptionMenu
-from languages import english, Igbo_10, kamwe,Yoruba
+from languages import english, oyana ,Igbo_10, kamwe,Yoruba
 loaded ={
     "english" : english.WORDS,
     "igbo": Igbo_10.WORDS,
     "kamwe":kamwe.WORDS,
-    # "oyana":oyana.WORDS,
+    "oyana":oyana.WORDS,
     "yoruba":Yoruba.WORDS,
     
 }
