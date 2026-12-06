@@ -1,139 +1,0 @@
-%PDF-1.4
-%
-1 0 obj
-<</Title (oyana.py)
-/Creator (Chromium)
-/Producer (Skia/PDF m155)
-/CreationDate (D:20261129192315+00'00')
-/ModDate (D:20261129192315+00'00')>>
-endobj
-3 0 obj
-<</ca 1
-/BM /Normal>>
-endobj
-5 0 obj
-<</Filter /FlateDecode
-/Length 1056>> stream
-xWۊ9}Wy!J]U,x9a `6	'Rju=elR:.$"Dh5
-E?+pBvvZ{!%_[3-r<j\5sH(5 b6ɕ1$LQ9Um,Uܦ3(PMcZ(*G'7mݵP1MS3(ǐwē/2p6%кv2Jtm8BEa؅\pTl]2zK-"Cɒ!YLC[66C'%qfԳF	gܩ4u	$WƤ$4WM3N%D#/ۆX%7cP4CS,jْ=[>_g ӈ%i|mLu],29Br"XRJ#cNGZ##'#HEHi&JXҾ>L5UE7S.Tab.Y1BbvO˳BͨX!Os|XESVgX%bRc-&b8Uج},%ACK"f#o]_XI"R|p|E'":P	wB4}/u4?@
-r;S<DXT$(Ov_8Ky}pp.^+}}w;x-Ln`BܒWzXzKn-`3˒;~
-;]D[AVwsKwگ͍"ZSuX\*3Vs7
-Wf}g5V|y0mesn-t	plyn[
-JWhsn|+EJ:87u~9l9-]m
-n[ykw1w:ۃPܜ=wϡ7i^սw[//2üu2u
-endstream
-endobj
-2 0 obj
-<</Type /Page
-/Resources <</ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
-/ExtGState <</G3 3 0 R>>
-/Font <</F4 4 0 R>>>>
-/MediaBox [0 0 612 792]
-/Contents 5 0 R
-/Tabs /S
-/Parent 6 0 R>>
-endobj
-6 0 obj
-<</Type /Pages
-/Count 1
-/Kids [2 0 R]>>
-endobj
-7 0 obj
-<</Type /Catalog
-/Pages 6 0 R
-/ViewerPreferences <</Type /ViewerPreferences
-/DisplayDocTitle true>>>>
-endobj
-8 0 obj
-<</Length1 11620
-/Filter /FlateDecode
-/Length 8319>> stream
-xz	xǱpUOϱ^"2@Y+i@֠cK\@2$lcM|oc8O>8a#A64g9^?鮮j',Mz\|soi?՚G'/D}-=i}@oh
-"n^4g(
-nlg?J>0}sm~w7r[:ܞ7`>^}+@@iց2VZXOz/}@}gxp-%u)pHVξxa&Hv$Gp ?u,ށyglD	)ˮ6bV!hz-xL|>Ťb!HoV^
-A
-0
-:߆p,{ak:mQ;w@=L^;aQ//ˁ ʌPV/eUx&eEfrXϴ.`oC!_
-ǉ$$Hmy{m)ۀ=fr͙Zۚۚ+ B+<@<#\+uN'[`4e"aH.H,0:`ía
-`&tBV[2JTw|:,hp\[B	V/PW/П
-p7C;,5t>贰:nvPa.,nX-.TPn;AzX:A	Bny.}per>K}M6_!˳>Ǵ,`h}ytFyh=F9+i,}E`+׳x>O,ˮO}plTڗ>7AA},hSw)o8k/H3qG)YZ6p/|z	>xY8<^pxVXp%6Ї>	L8SdߓJ>0_90x4$k`fd|Y[X[-#ħ`cp7!`?q~aa`ewK`H0zrI'zO=1YO8n:7H&{b]iRS;w-=͟>}vwEwq].O;i5>K{4>ݏ,}d#<rGøi3IlsթnZi`ƽ؍8bnXaA׃>|)!.-݇"C1yG x{c .C0F4t=v&gY\t^wq]ŵ3>EfVZQ<r3pqKwtbSc :so;rrs9rĺ@0+QZu]3d5 ze#.뤋,%"*.#{p"I{Iq+45
-fjމekaiFrX$cZcӚyN?o=y'iHd_OXH#D"=m==H{'EE#=Hf,ն4Ϙ>mjSuS&_;abfkbW+Ǝ(+^^R<jdax6<*˙$Q)Gkj&Z%FaEFݥ8K1c1o0cLի઒bVSM݃M͚jZT>٪B[B%ŪZUTk;zk5%ŸaM贗Nc6QR({'
-U{NR.µFcSsmMA(RR<pj5VLHCHJY|w$#9ZGRR.7QE|_R\ik5FQ4<>,kj)00}qRH{"SuZ]NSz{KhM46ؾ'oUQŐ]xEvuS'Y	ש]6p[RZ4n0	d
-9%!ciSs]FZd=f{.OjIӚ{ء7bڍsFl8,inEX'vWب镭狂^*nJSNVٕo,Hf7ֈgvgiVmO_cmպ6~2jOkd	$fG6ZۛɰhiM{AO9Z-!'4\amos<#,0< dZloњ;[iQt ĞbL<i6ylL#GõCFk.Ȑ1!%p-V_eа!%Cˆ2Uڌp(:j5Y<־(iB<55LNZB4f'6Ą?ŅU%'-e>yYZ.Ո561XR
-Òyv_ҺHX%&M`4"רx[해Izq-KhSX~fZ]j]ƞ{wb̖j;ziWYؓ6[pp%;	ߩኦ1\1y޼ ߲shjޫ,(aPd5ͻd,zs X0<aaX̂6KZwZz-LoAhv5Dz'!ǰk6:\ǒ{zZT~AjS#c>>I[qD࠺<c4+z4zBJhLH	&IY4Oi袟aSwyl(}[ĭ"^'*Wʭr/18M$JӸq^/Rħ~<¹QcP$K;(<e˖TǂBT D_(nFR8=#rj(5	<}|J.(Fg0  +ҖtPEulB}^mxhOK-<tުUV{hիfGu%XlȤ(wSk]LHVVyY"Êo3\'a9oF!Dp89	'
-,ȝT
-'<Sy,1GAAm9s(p~p9dwg|sP]^]uW%"~D"虯j\Id?*wUUYii\HAL߃Cx<uy%Lw|gf	Z@oS<=:β@+8sIN1?\rA t%>W+UD
-U~DU++Fj!E	r܃MvO/G>yucS/Z^i}㿸[5ip_E8_̧@ǆ{ue(pؒٓLJu%"CStUCq&vAI5=|ʼ|d.ή$hF#)p@,$s+[*ںR603*G&rHR-+/ڹ0Mn"vm	Z|A!Y 6 ^W[zۨͧ	#֌R)YryX'*hd+>u<c~58>p-6\;stwLx ʃ)n<!=X8W{qPs+hsE3KH{Gcs
-	/JiaNU⣲8%\*8PbC`MyrZgG.SA&Rf%[BS4E]єi̹)旫mSg3]0t3ͫS`KĦZ[mC-l#Q؊7"w%":ϺpģȉΉ"quvbKYFv!v{IӚK> t>Sgh'mz]<0"͝%ܳ$J('k#,,YVdLO?*O<#E/Gsd$b݃جz^q':$9?^|%w~Ȏ6f!<Kyq@ud+D $ٙ]]+UY	EUU	=:Vnx$@EcG̣#̩/c'#7O?mn\׭5?A2j( !_N.yY[gQ_91~]]8b2?>/5k>|%ģ;wi]3'O<קl7o-&S U;#r?@syȵQTu?ڬH񧟱sHSB!_zٜ͙f޾|
-876(P R ?@FC7;ʕ2)W(JJBDGH\Rv({ZT)D\J&oȿnevR\tke>C9~%$HaxMg`옰vGvWw|";e;o=m+UlP<Jv˥47sQ%iޤY$7O-rLt7U	Eg
-qhyD5[^;sd?D"c=JG紌8w*y_1jz4Ͽ7l:@jz=`U>580o	@+y/)}:6"WJɓFҊG,*$#'@`OsĂo~\zQLEDGɛǣdYG<ҹ<2^F䐺E箊	=zg,0+owY)DJQg&:{a^6{عNrv,OΆ<XCk#yи,Iʟp\&;=2^6ϲ~VX[Z^^V	6BGV~3[&o[^4eKկ|mms'=SW&_80((t'On
-WĆO:N%S_)pKr+b<5QSt+zhyV3\9e)I_|ٛoڌ-Z%xMl7?0b|\y >g\H,`m>>.tqMmbSj= JGJdV[4GLpwQ*sy[ǡ2LQKg:eB` V	.p5d,hV^qSkθ<BcZ%]w,޺=''^[@eK~7>g4[9;V-Kq:C}]k88d8vsF5L7
-P~3d}Ri	_L20 \yIA8*uQy^RωZ$Ox@q(x]rӁ	OuKhBrEhCSV+FWfpQ8eq⢮72jୡC;zX1yt6bhE!#lCipd#$MSJ:	V9?R4.5Y9LŃCTQ7˧x
-XF_]/Yq+;уǉ~w^eٰOd6|$3Yfrhxa1֯0Hϋb{^x䲖y>3#X3tp[OT;yך˟x+7u7L?3sxH8f[[hpv7
-Q<vDYTwD*ktt*ٙ 4RdMUXȧ0Wf_*%o8!^|sδuNzl֋vFuO})?噬<OL傕+B
-Uɢ#7C< 6΅WT,|η\wb/ |@W	^p1o8I@BeoΤFІX F+E^=qLՃ=i'vPDb}Ŵ]UՙC9߈Gu:X7%8\W}lswwIf\iSV;Xi4"x%|Ku6v"`
-HN	fNex_,<2=g["h*,N	;%)^"R*æR~U=Rp\S*4qhv)6KMʙMgbl-ܙ22fESWcz1n߾{Ƿ-)OrڵKo'\ԡmL?9sЎTjﯘ^eu*c!72ݗk̕%?Vo9be^_p2I-U&Г>Alpθ(9%{Z(2+8>5?JM EK0W[p;n5_^ZCg[Xa r"^U<1]-g岳oDپvNj}t;V}7dFʇv\pEm J6څX:vvQ	AB!rMm.
-#؝@Lwz9w>3_%wҲJ8hІ_5g \.|]AWg@cAD/{l@ds|.$h܉9;/:^Zy3ުtS3UM}+4l/7n, b-19r=oUE1WK^ys:Z|9	)r7qٺFq[ea(Aztƫsw<1e6HlU;oVwYJ-@il(p<z.хFz!"/6Hͪ+2;9OEO<Z4>@ǙO8bv9.Bq
-8B7yIMR;gl9qj$X	oCţ^`;rH22΄$FgY.A}3Io|v1jS^軴@ʛ:6_|8RBů+c)K͏ruQf'9N2*(B'	+n.򌌝c!V[#XC\w\x">̇:-g/{9p%N̓1_Y;8<g%o%29c4gH"Pt=WV|sOȶO4.c<Wr_pWl3<O\=Oc`>Oz?o")3?l6) IDX_J6].Bu8,&~w[ e6cc4Q^UhDg:ɤ@tcLݏTQțp3<aף3^ݐ[WІ}3wgG@ԎP/mŜSgNz486ߖKA")HSUeP٥6.2<|/Ws2K7s̉U{O9~[T `8qHІ6I{N>h|u;EpG=O$	vKpWYF(PZa ufNԺIdAʖWp2dR	dj>\ngx<.t3A'EO]O?˶f8zLEa2pdUoȧcmk'8|6m7fWb2xmF
-endstream
-endobj
-9 0 obj
-<</Type /FontDescriptor
-/FontName /AAAAAA+DroidSansMono
-/Flags 5
-/Ascent 927.73438
-/Descent -244.14063
-/StemV 68.847656
-/CapHeight -713.86719
-/ItalicAngle 0
-/FontBBox [-152.34375 -270.99609 642.08984 1056.15234]
-/FontFile2 8 0 R>>
-endobj
-10 0 obj
-<</Type /Font
-/FontDescriptor 9 0 R
-/BaseFont /AAAAAA+DroidSansMono
-/Subtype /CIDFontType2
-/CIDToGIDMap /Identity
-/CIDSystemInfo <</Registry (Adobe)
-/Ordering (Identity)
-/Supplement 0>>
-/W [0 96 600.09766]
-/DW 0>>
-endobj
-11 0 obj
-<</Filter /FlateDecode
-/Length 343>> stream
-x]n0E
-/Ey'B"P$}4@`AY4xɫRp]OmMRu[7b;ٚ9yUbhT?$A.F);RyႥ)gN̯HܱcՑ2Ҭk^e|3qϲ727-F!HyRe2RݿsW@vۯFt7H- TrKŒA%d)-ptBC	KfwW_<F.pqg``nuCC5P3ȑG.ybý+,o-c]kRn6Ch4o]ֲD
-endstream
-endobj
-4 0 obj
-<</Type /Font
-/Subtype /Type0
-/BaseFont /AAAAAA+DroidSansMono
-/Encoding /Identity-H
-/DescendantFonts [10 0 R]
-/ToUnicode 11 0 R>>
-endobj
-xref
-0 12
-0000000000 65535 f 
-0000000015 00000 n 
-0000001337 00000 n 
-0000000173 00000 n 
-0000011004 00000 n 
-0000000210 00000 n 
-0000001537 00000 n 
-0000001592 00000 n 
-0000001709 00000 n 
-0000010114 00000 n 
-0000010360 00000 n 
-0000010590 00000 n 
-trailer
-<</Size 12
-/Root 7 0 R
-/Info 1 0 R>>
-startxref
-11149
-%%EOF

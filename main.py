@@ -1,11 +1,11 @@
 
 from tkinter import Entry, Label ,Tk , Button, StringVar,OptionMenu
-from languages import english, Igbo_10, kamwe, oyana,Yoruba
+from languages import english, Igbo_10, kamwe,Yoruba
 loaded ={
     "english" : english.WORDS,
     "igbo": Igbo_10.WORDS,
     "kamwe":kamwe.WORDS,
-    "oyana":oyana.WORDS,
+    # "oyana":oyana.WORDS,
     "yoruba":Yoruba.WORDS,
     
 }
@@ -24,7 +24,7 @@ def run_terminal():
     print(loaded[lang].get(word,"Not added yet"))
     
 def run_gui(): 
-    window= Tk
+    window= Tk()
     window.title("language")
     window.geometry("500x250")
     
