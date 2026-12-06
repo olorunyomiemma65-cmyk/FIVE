@@ -33,7 +33,7 @@ def run_gui():
     result = StringVar()
     
     def search_word():
-     word = entry.get.strip().lower()
+     word = entry.get().strip().lower()
      result.set(loaded[selected.get()].get(word,"Not added yet"))
      
     OptionMenu(window, selected, *loaded.keys()).pack(pady=10)
